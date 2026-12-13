@@ -1,0 +1,1405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LET HER LEARN | Girls' Education</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+<link rel="icon" type="png" href="logooo frrr.png">
+<style>
+:root {
+    --bg: #faf5f2;
+    --paper: #fffdfb;
+    --pink: #d6a4a6;
+    --rose: #b77e85;
+    --blush: #f1dfdd;
+    --pale: #f7ece9;
+    --ink: #382e30;
+    --muted: #837477;
+    --line: #eadbd7;
+    --wine: #754b55;
+    --dust: #e8cfcc;
+}
+
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'DM Sans', sans-serif;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img, video {
+    max-width: 100%;
+    display: block;
+}
+
+button {
+    font-family: inherit;
+}
+
+.topline {
+    height: 5px;
+    background: linear-gradient(90deg, #ead2cf, #c88e94, #f0dfd8);
+}
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 30;
+    background: rgba(250,245,242,.95);
+    backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--line);
+}
+
+.nav-inner {
+    max-width: 1180px;
+    margin: auto;
+    padding: 14px 28px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.brand {
+    font: 600 22px 'Playfair Display', serif;
+}
+
+.brand span {
+    color: var(--rose);
+}
+
+.nav-links {
+    display: flex;
+    gap: 21px;
+    align-items: center;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--muted);
+}
+
+.nav-links a {
+    padding: 8px 0;
+    border-bottom: 1px solid transparent;
+}
+
+.nav-links a:hover {
+    color: var(--wine);
+    border-color: var(--rose);
+}
+
+.menu-btn {
+    display: none;
+    border: 1px solid var(--line);
+    background: transparent;
+    padding: 8px 11px;
+    color: var(--wine);
+}
+
+.wrap {
+    max-width: 1120px;
+    margin: auto;
+    padding-left: 28px;
+    padding-right: 28px;
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: 1.03fr .97fr;
+    gap: 54px;
+    align-items: center;
+    padding-top: 80px;
+    padding-bottom: 76px;
+}
+
+.eyebrow {
+    font-size: 9px;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    color: var(--rose);
+    font-weight: 700;
+}
+
+h1, h2, h3, p {
+    margin-top: 0;
+}
+
+h1 {
+    font: 500 clamp(58px,7vw,91px)/.94 'Playfair Display',serif;
+    letter-spacing: -3px;
+    margin: 20px 0;
+}
+
+h1 em {
+    color: var(--rose);
+    font-weight: 500;
+}
+
+.hero-copy {
+    font-size: 13px;
+    line-height: 1.95;
+    color: var(--muted);
+    max-width: 470px;
+}
+
+.actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 18px;
+    border: 1px solid var(--wine);
+    font-size: 9px;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+    transition: .2s;
+}
+
+.btn.fill {
+    background: var(--wine);
+    color: white;
+}
+
+.btn:hover {
+    background: var(--rose);
+    border-color: var(--rose);
+    color: white;
+}
+
+.hero-visual {
+    height: 430px;
+    background: linear-gradient(145deg,#f0dfdc,#e8cfcc);
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+
+
+.hero-quote {
+    z-index: 1;
+    text-align: center;
+    font: italic 42px/1.12 'Playfair Display',serif;
+    color: var(--wine);
+}
+
+.hero-quote small {
+    display: block;
+    font: 9px 'DM Sans',sans-serif;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-top: 18px;
+    color: var(--rose);
+}
+
+.hero-caption {
+    position: absolute;
+    bottom: 18px;
+    right: 20px;
+    font-size: 8px;
+    letter-spacing: 1.6px;
+    text-transform: uppercase;
+    color: var(--wine);
+    z-index: 2;
+}
+
+.ribbon {
+    background: var(--wine);
+    color: #fff8f5;
+    text-align: center;
+    padding: 20px 24px;
+    font: italic 21px 'Playfair Display',serif;
+}
+
+.ribbon small {
+    display: block;
+    font: 8px 'DM Sans',sans-serif;
+    letter-spacing: 1.7px;
+    text-transform: uppercase;
+    color: #e8c9c9;
+    margin-top: 8px;
+}
+
+section {
+    padding: 76px 0;
+    scroll-margin-top: 74px;
+}
+
+.section-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.section-head h2 {
+    font: 500 clamp(36px,4vw,50px)/1.08 'Playfair Display',serif;
+    margin: 9px 0 0;
+}
+
+.section-head > p {
+    max-width: 400px;
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.85;
+    margin: 0;
+}
+
+/* ABOUT US */
+
+.about {
+    background: var(--paper);
+}
+
+.about-intro {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 44px;
+    align-items: start;
+    margin-bottom: 36px;
+}
+
+.about-lead {
+    font: 500 28px/1.35 'Playfair Display',serif;
+    color: var(--wine);
+}
+
+.about-copy {
+    font-size: 12px;
+    line-height: 1.95;
+    color: var(--muted);
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    gap: 13px;
+}
+
+.member {
+    min-width: 0;
+}
+
+.member-photo {
+    height: 190px;
+    background: linear-gradient(145deg,#f2e3df,#e4c9c7);
+    position: relative;
+    overflow: hidden;
+}
+
+.member-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.member-photo .photo-note {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 12px;
+    color: var(--wine);
+    font: italic 16px 'Playfair Display',serif;
+}
+
+.member-name {
+    font: 500 18px 'Playfair Display',serif;
+    margin: 12px 0 4px;
+    color: var(--wine);
+}
+
+.member-role {
+    font-size: 8px;
+    letter-spacing: 1.3px;
+    text-transform: uppercase;
+    color: var(--rose);
+    margin-bottom: 7px;
+}
+
+.member-desc {
+    font-size: 10px;
+    line-height: 1.7;
+    color: var(--muted);
+}
+
+/* OUR ACTION */
+
+.action {
+    background: #f5e8e5;
+}
+
+.action-grid {
+    display: grid;
+    grid-template-columns: .9fr 1.1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.action-art {
+    background: #e8d0cd;
+    min-height: 355px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+}
+
+.notebook-stack {
+    width: 220px;
+    height: 260px;
+    position: relative;
+}
+
+.notebook {
+    position: absolute;
+    width: 178px;
+    height: 228px;
+    border: 1px solid rgba(117,75,85,.35);
+    box-shadow: 7px 8px 0 rgba(117,75,85,.08);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font: italic 25px/1.1 'Playfair Display',serif;
+    color: var(--wine);
+    padding: 18px;
+}
+
+.notebook.one {
+    background: #fbf3ed;
+    transform: rotate(-8deg);
+    left: 0;
+    top: 8px;
+}
+
+.notebook.two {
+    background: #d8b6b5;
+    transform: rotate(7deg);
+    right: 0;
+    top: 25px;
+}
+
+.action-copy h3 {
+    font: 500 33px 'Playfair Display',serif;
+    margin: 0 0 14px;
+}
+
+.action-copy p {
+    font-size: 12px;
+    line-height: 1.95;
+    color: var(--muted);
+}
+
+/* RESEARCH */
+
+.research {
+    background: var(--bg);
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 13px;
+    margin-bottom: 22px;
+}
+
+.stat {
+    padding: 23px;
+    background: var(--paper);
+    border: 1px solid var(--line);
+}
+
+.stat strong {
+    display: block;
+    font: 500 clamp(31px,4vw,44px) 'Playfair Display',serif;
+    color: var(--rose);
+}
+
+.stat span {
+    display: block;
+    font-size: 10px;
+    line-height: 1.7;
+    color: var(--muted);
+    margin-top: 7px;
+}
+
+.research-notes {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 13px;
+}
+
+.note {
+    background: var(--paper);
+    padding: 21px;
+    border-left: 2px solid var(--pink);
+}
+
+.note h3 {
+    font: 500 20px 'Playfair Display',serif;
+    margin-bottom: 8px;
+    color: var(--wine);
+}
+
+.note p, .note li {
+    font-size: 11px;
+    line-height: 1.85;
+    color: var(--muted);
+}
+
+.source-line {
+    font-size: 9px !important;
+    color: #9b8989 !important;
+    margin-top: 13px;
+}
+
+/* INTERVIEWS */
+
+.interviews {
+    background: var(--paper);
+}
+
+.interview-tabs {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 18px;
+    flex-wrap: wrap;
+}
+
+.tab {
+    border: 1px solid var(--line);
+    background: transparent;
+    padding: 11px 16px;
+    font-size: 9px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--muted);
+    cursor: pointer;
+}
+
+.tab.active {
+    background: var(--wine);
+    color: white;
+    border-color: var(--wine);
+}
+
+.interview-panel {
+    display: none;
+    background: var(--bg);
+    border: 1px solid var(--line);
+    padding: 28px;
+}
+
+.interview-panel.active {
+    display: block;
+}
+
+.interview-top {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 28px;
+    align-items: end;
+    padding-bottom: 22px;
+    border-bottom: 1px solid var(--line);
+    margin-bottom: 5px;
+}
+
+.interview-name {
+    font: 500 31px 'Playfair Display',serif;
+    color: var(--wine);
+    margin-bottom: 4px;
+}
+
+.interview-role {
+    font-size: 8px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--rose);
+    line-height: 1.7;
+}
+
+.interview-context {
+    font-size: 11px;
+    line-height: 1.85;
+    color: var(--muted);
+}
+
+.qa {
+    display: grid;
+    grid-template-columns: .8fr 1.2fr;
+    gap: 22px;
+    padding: 17px 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.qa:last-child {
+    border-bottom: 0;
+}
+
+.qa strong {
+    font: italic 17px/1.35 'Playfair Display',serif;
+    color: var(--wine);
+}
+
+.qa p {
+    font-size: 11px;
+    line-height: 1.9;
+    color: var(--muted);
+    margin: 0;
+}
+
+/* GALLERY */
+
+.gallery {
+    background: #f7eeeb;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: 1.15fr .85fr .85fr;
+    grid-template-rows: 190px 190px;
+    gap: 12px;
+}
+
+.photo-slot {
+    position: relative;
+    background: #ead6d3;
+    overflow: hidden;
+    min-height: 150px;
+}
+
+.photo-slot:first-child {
+    grid-row: span 2;
+}
+
+.photo-slot img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    inset: 0;
+}
+
+.photo-slot .hint {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 15px;
+    color: var(--wine);
+    font: italic 18px 'Playfair Display',serif;
+    background: linear-gradient(135deg,#f2e2df,#e6c9c7);
+}
+
+.photo-slot img:not([src=""]) {
+    z-index: 1;
+}
+
+.gallery-grid-reverse {
+    direction: rtl;
+}
+
+.gallery-grid-reverse .photo-slot {
+    direction: ltr;
+}
+
+/* FILM */
+
+.film {
+    background: var(--paper);
+}
+
+.film-frame {
+    background: #30292b;
+    aspect-ratio: 16/8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.film-frame video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* CLOSING */
+
+.closing {
+    background: var(--wine);
+    color: #fff8f5;
+    text-align: center;
+    padding: 86px 28px;
+}
+
+.closing .eyebrow {
+    color: #e8c9c9;
+}
+
+.closing h2 {
+    font: 500 clamp(37px,5vw,60px)/1.15 'Playfair Display',serif;
+    max-width: 780px;
+    margin: 18px auto;
+}
+
+.closing p {
+    max-width: 550px;
+    margin: auto;
+    color: #eadbd8;
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+footer {
+    background: #382e30;
+    color: #d5c1bf;
+    padding: 22px 28px;
+    font-size: 8px;
+    letter-spacing: 1.2px;
+}
+
+.footer-inner {
+    max-width: 1120px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media(max-width:850px) {
+    .team-grid {
+        grid-template-columns: repeat(3,1fr);
+    }
+}
+
+@media(max-width:700px) {
+    .nav-inner {
+        padding: 13px 18px;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: var(--bg);
+        padding: 15px 20px;
+        border-bottom: 1px solid var(--line);
+        flex-wrap: wrap;
+    }
+
+    .nav-links.open {
+        display: flex;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding-top: 55px;
+        gap: 30px;
+    }
+
+    .hero-visual {
+        height: 330px;
+    }
+
+    .wrap {
+        padding-left: 21px;
+        padding-right: 21px;
+    }
+
+    section {
+        padding: 58px 0;
+    }
+
+    .section-head {
+        display: block;
+    }
+
+    .section-head > p {
+        margin-top: 13px;
+    }
+
+    .about-intro,
+    .action-grid,
+    .interview-top {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .team-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .member-photo {
+        height: 210px;
+    }
+
+    .stats,
+    .research-notes {
+        grid-template-columns: 1fr;
+    }
+
+    .qa {
+        grid-template-columns: 1fr;
+        gap: 6px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 170px 170px 170px;
+    }
+
+    .photo-slot:first-child {
+        grid-column: span 2;
+        grid-row: auto;
+    }
+
+    .footer-inner {
+        display: block;
+        line-height: 2;
+    }
+}
+
+@media(max-width:390px) {
+    .team-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .member-photo {
+        height: 160px;
+    }
+}
+
+
+</style>
+</head>
+
+<body>
+
+<div class="topline"></div>
+
+<nav>
+    <div class="nav-inner">
+        <a class="brand" href="#home">LET HER <span>LEARN.</span></a>
+
+        <button class="menu-btn" onclick="document.querySelector('.nav-links').classList.toggle('open')">
+            Menu
+        </button>
+
+        <div class="nav-links">
+            <a href="#about">About us</a>
+            <a href="#action">Our action</a>
+            <a href="#research">Mumbai</a>
+            <a href="#interviews">Interviews</a>
+            <a href="#gallery">Gallery</a>
+
+        </div>
+    </div>
+</nav>
+
+<main id="home">
+
+<!-- HERO -->
+
+<header class="wrap hero">
+
+    <div>
+        <div class="eyebrow">A Global Perspectives project · Girls' education</div>
+
+        <h1>LET HER<br><em>LEARN.</em></h1>
+
+        <p class="hero-copy">
+            A girl's education should never depend on her circumstances, her income, or the expectations placed on her. We looked at the barriers girls face in Mumbai, listened to people working in education, and took a small step towards making learning resources more accessible.
+        </p>
+
+        <div class="actions">
+            <a class="btn fill" href="#about">Meet the project</a>
+            <a class="btn" href="#research">Explore the research</a>
+        </div>
+    </div>
+
+    <div class="hero-visual">
+        <img src="GROUP PIC FR FR.jpeg" style="width: 100%; height: 100%; object-fit: cover; border-radius: 16px; border:8px solid #99707a; outline: 1 px solid #99707a; outline-offset: 8px;">
+
+    </div>
+
+</header>
+
+<div class="ribbon">
+    “A world that educates its girls gives them the power to shape it.”
+    <small>A thought behind LET HER LEARN</small>
+</div>
+
+<!-- FOUR IMAGE STRIP -->
+
+<section style="width:100%;padding:22px 28px 30px;background:#faf5f2;">
+
+    <div style="width:100%;max-width:1120px;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:space-evenly;align-items:center;gap:18px;">
+
+        <img src="education.jpg" alt="Girls with their school notebooks"
+        style="flex:1 1 200px;max-width:250px;width:100%;aspect-ratio:1/1;object-fit:cover;border:1px solid #d6b8b5;border-radius:14px;padding:5px;background:#f0dfdc;box-shadow:0 3px 12px rgba(93,57,63,0.06);">
+
+        <img src="girls-education.jpg" alt="A student reading"
+        style="flex:1 1 200px;max-width:250px;width:100%;aspect-ratio:1/1;object-fit:cover;border:1px solid #d6b8b5;border-radius:14px;padding:5px;background:#f0dfdc;box-shadow:0 3px 12px rgba(93,57,63,0.06);">
+
+        <img src="importance-of-girl-child-education.jpg" alt="Girls learning in a classroom"
+        style="flex:1 1 200px;max-width:250px;width:100%;aspect-ratio:1/1;object-fit:cover;border:1px solid #d6b8b5;border-radius:14px;padding:5px;background:#f0dfdc;box-shadow:0 3px 12px rgba(93,57,63,0.06);">
+
+        <img src="Solution-1-1024x643.jpg" alt="Students learning together"
+        style="flex:1 1 200px;max-width:250px;width:100%;aspect-ratio:1/1;object-fit:cover;border:1px solid #d6b8b5;border-radius:14px;padding:5px;background:#f0dfdc;box-shadow:0 3px 12px rgba(93,57,63,0.06);">
+
+    </div>
+</section>
+
+<!-- ABOUT US -->
+
+<section class="about" id="about">
+<div class="wrap">
+
+    <div class="section-head">
+        <div>
+            <div class="eyebrow">01 / About us</div>
+            <h2>About us</h2>
+        </div>
+    </div>
+
+    <div class="about-intro">
+
+        <div class="about-lead">
+            Education should expand a girl's choices, not become another choice made for her.
+        </div>
+
+        <div class="about-copy">
+            LET HER LEARN is our Global Perspectives project on girls' education, with a focus on Mumbai. Through research and interviews, we explored the ways money, gender expectations, safety, school facilities and family responsibilities can shape a girl's education. We wanted to understand more than whether girls enter school. We wanted to understand what helps them stay, continue and decide what comes next.
+
+            <br><br>
+
+            We also wanted to do something practical. Our school notebook drive gave unused pages a second life and turned them into notebooks for girls supported by Nanhi Kali.
+        </div>
+
+    </div>
+
+    <div class="team-grid">
+
+        <article class="member">
+            <div class="member-photo">
+
+                <img src="dia k baby pic.JPG" alt="Team member 1" onerror="this.style.display='none'">
+            </div>
+            <div class="member-name">Dia Kothari</div>
+
+            <div class="member-desc">I'm Dia Kothari, a 15 year old student studying in the BIS. I love art, music and sports. I've always noticed the disparities between girls and boys, in education and the societal expectations put on them. I was and was very intent on choosing this topic and hoping to make a difference! </div>
+        </article>
+
+        <article class="member">
+            <div class="member-photo">
+
+                <img src="armaan baby pic.jpeg" alt="Team member 2" onerror="this.style.display='none'">
+            </div>
+            <div class="member-name">Armaan Bajla</div>
+
+            <div class="member-desc">I am Armaan Bajla, a 14 year old student from the Bombay International School. I enjoy listening to music and playing football. I chose this topic since i’ve noticed disparity in education between boys and girls and wanted to raise awareness about this problem.</div>
+        </article>
+
+        <article class="member">
+            <div class="member-photo">
+  
+                <img src="dia d baby pic.JPG" alt="Team member 3" onerror="this.style.display='none'">
+            </div>
+            <div class="member-name">Dia Dwarkadas</div>
+  
+            <div class="member-desc">Hi my name is dia, I love music and sports. I strongly feel that every girl should get the opportunity to learn, and experience how fun school is!</div>
+        </article>
+
+        <article class="member">
+            <div class="member-photo">
+
+                <img src="saanvee baby pic fr.jpg" alt="Team member 4" onerror="this.style.display='none'">
+            </div>
+            <div class="member-name">Saanvee Sharma</div>
+  
+            <div class="member-desc">Hi! I’m Saanvee, a 15 year old student at BIS and I love learning. I want to help girls around me, who don’t have the same opportunities as me, to learn too.</div>
+        </article>
+
+        <article class="member">
+            <div class="member-photo">
+
+                <img src="nainika baby pic.png" alt="Team member 5" onerror="this.style.display='none'">
+            </div>
+            <div class="member-name">Nainika Gupta</div>
+
+            <div class="member-desc">I’m Nainika, a 15 year old student, and I love exploring new hobbies. I believe every girl deserves equal opportunities and access to education, as it empowers them with the freedom to shape their own future.</div>
+        </article>
+
+    </div>
+</div>
+</section>
+
+<!-- OUR ACTION -->
+
+<section class="action" id="action">
+<div class="wrap">
+
+    <div class="section-head">
+        <div>
+            <div class="eyebrow">02 / Action</div>
+            <h2>Taking Action</h2>
+        </div>
+    </div>
+
+    <div class="action-grid">
+
+        <div class="action-art">
+            <img src="Minimalist Aesthetic Summer Photo Collage .jpg">
+        </div>
+
+        <div class="action-copy">
+            <h3>The notebook drive</h3>
+
+            <p>
+                We organised a <b>notebook drive at school</b> and collected unused pages that would otherwise have gone to waste. Instead of throwing them away, we brought the pages together and <b>rebound them into fresh notebooks.</b>
+            </p>
+
+            <p>
+                We designed the covers ourselves, giving each notebook a new look and a new purpose. The completed notebooks were then donated to girls through <b><u> <a href="https://donor.nanhikali.org/dnrsponsornk?regionType=KCMET&gad_source=1&gad_campaignid=24554045977&gbraid=0AAAABBTnzor0Hp3U1UnlwWt9eYZW9eefH&gclid=EAIaIQobChMIj-KrvvzImAMVAydECB0B0xoXEAAYASAAEgLliPD_BwE" target="_blank">Nanhi Kali</a></u></b>.
+            </p>
+            <p>
+                <b>The covers we designed were digitally hand drawn artworks of girls in fields not typically associated with women or girls, to act as anti-propoganda against societal expectations and perhaps inspire the girls!. </b>
+            </p>
+            <p>
+                It was a small , practical contribution. It also made us think about how something that one student might overlook can become a useful resource for another.
+
+            </p>
+            
+            <h3>Spreading Awareness</h3>
+            
+            <p>
+                <b>Poems - </b> Our team members each wrote meaningful poems on the topic. Additionally, after presenting our project to students at school, they too contributed a few lines to compile into a poem to put on our school's magazine. 
+                To view some of the poems, click <a href=""><b><u>HERE</u></b></a>.
+            </p>
+            <br>
+            <p>
+                <b>Visiting students - </b> Our team visited a BMC school that was partnered with the <a href="https://pehlayakshar.org/" target="_blank"><b><u>Pehle Akshar Foundation</u></b></a>. We talked to a set of students around our age to get their opinions and identify our similarities and differences. 
+                We thoroughly enjoyed this experience, and it helped us gain a new perspective.
+            </p>
+            <p>
+                <b>In school - </b> along with our GP Summit, where we presented our project to students throughout grades 6-10 along with teachers and parents, we also designed posters to put around our school building and around where we were presenting. These posters consisted of statistics and facts from our research, along with attractive designs essentially to spread awareness on the topic.
+            </p>
+        </div>
+        <p><b>Scroll to the bottom of the page to go to the notebook covers and poems.</b></p>
+    </div>
+</div>
+</section>
+
+<!-- RESEARCH -->
+
+<section class="research" id="research">
+<div class="wrap">
+
+    <div class="section-head">
+        <div>
+            <div class="eyebrow">03 / Our research</div>
+            <h2>Girls' education in Mumbai</h2>
+        </div>
+        <p>Our research looked at literacy, affordability and the everyday barriers that can interrupt a girl's education.</p>
+    </div>
+
+    <div class="stats">
+
+        <div class="stat">
+            <strong>91.48%</strong>
+            <span>Male literacy rate in Mumbai, Census 2011</span>
+        </div>
+
+        <div class="stat">
+            <strong>86.45%</strong>
+            <span>Female literacy rate in Mumbai, Census 2011</span>
+        </div>
+
+        <div class="stat">
+            <strong>5.03</strong>
+            <span>Percentage-point difference between male and female literacy rates in Mumbai, Census 2011</span>
+        </div>
+
+    </div>
+
+    <div class="research-notes">
+
+        <article class="note">
+            <h3>When money is tight</h3>
+            <p>
+                Research by Banerji (2000) and the Praja Foundation (2016) links school absence and discontinuation to economic pressure and child labour. When families have to make difficult financial decisions, girls may be more likely to leave school or take on work and family responsibilities.
+            </p>
+        </article>
+
+        <article class="note">
+            <h3>The work beyond school</h3>
+            <p>
+                Domestic chores and caring for younger siblings can take time away from studying. These responsibilities are often placed more heavily on girls, making it harder to attend school regularly or continue into higher grades.
+            </p>
+        </article>
+
+        <article class="note">
+            <h3>Safety and facilities</h3>
+            <p>
+                Distance, unsafe journeys and the lack of clean, separate toilets can affect whether girls feel able to attend school, especially as they get older. Access is about more than having a school nearby. It is also about having an environment where girls can learn comfortably.
+            </p>
+        </article>
+
+        <article class="note">
+            <h3>Who gets which opportunities?</h3>
+            <p>
+                Research by Vacha Women's Resource Centre (2002) describes how some parents prioritised private English-medium education for sons while daughters attended municipal schools. This points to how gender expectations can shape the quality of educational opportunities children receive.
+            </p>
+        </article>
+
+        <article class="note">
+            <h3>A history of changing access</h3>
+            <p>
+                Mumbai's first all-girls school opened in 1824. Women were admitted to higher education at the University of Bombay from 1875. These milestones reflect how access to education for women has expanded over time, while barriers have continued in different forms.
+            </p>
+        </article>
+
+        <article class="note">
+            <h3>Beyond enrolment</h3>
+            <p>
+                A girl being enrolled in school does not automatically mean she has an equal chance to learn. Teacher attention, classroom experience, affordability, facilities and the transition to higher education all shape what education is actually available to her.
+            </p>
+        </article>
+
+    </div>
+
+    <p class="source-line">
+        Sources from our project research: Census of India (2011); Banerji (2000); Praja Foundation (2016); Vacha Women's Resource Centre (2002). The literacy gap is the difference between the two cited rates, expressed in percentage points.
+    </p>
+
+</div>
+</section>
+
+<!-- INTERVIEWS -->
+
+<section class="interviews" id="interviews">
+<div class="wrap">
+
+    <div class="section-head">
+        <div>
+            <div class="eyebrow">04 / Interviews</div>
+            <h2>Perspectives that stayed with us</h2>
+        </div>
+        <p>We spoke to people with different experiences of education. Their perspectives helped us look beyond statistics and understand how opportunity is shaped in real life.</p>
+    </div>
+
+    <div class="interview-tabs">
+        <button class="tab active" onclick="showInterview('deepti',this)">Deepti Khera · Educator</button>
+        <button class="tab" onclick="showInterview('radha',this)">Radha Goenka · Pehlay Akshar</button>
+    </div>
+
+    <!-- DEEPTI -->
+
+    <div class="interview-panel active" id="deepti">
+
+        <div class="interview-top">
+            <div>
+                <div class="interview-name">Deepti Khera</div>
+                <div class="interview-role">
+                    Teacher educator at Bombay International School<br>
+                    Community service learning lead · Former education journalist
+                </div>
+            </div>
+
+            <p class="interview-context">
+                Deepti spoke about her own schooling, the differences between educational environments, and how learning outside the classroom helped shape her path. Her experience offered a personal perspective on what schools can make possible, and what they can sometimes leave out.
+            </p>
+        </div>
+
+        <div class="qa">
+            <strong>What was your experience of school like?</strong>
+            <p>
+                Deepti attended a government state-board school. Her classes had around 50 students, of whom approximately 15 were girls. She described an environment where teaching was often based on rote learning, with strict teachers and limited opportunities for co-curricular activities. Compared with the space for discussion and exploration she sees in other educational settings, students had fewer chances to question ideas or develop interests beyond the prescribed curriculum.
+            </p>
+        </div>
+
+        <div class="qa">
+            <strong>What did you notice when comparing it with BIS?</strong>
+            <p>
+                She highlighted the difference in classroom culture. In her earlier school, learning was more focused on remembering information and following instructions. She felt there was less emphasis on critical thinking, asking questions and exploring different perspectives. The comparison showed how a student's experience can be shaped not only by whether they attend school, but also by the kind of learning environment they enter.
+            </p>
+        </div>
+
+        <div class="qa">
+            <strong>How did you find your own direction?</strong>
+            <p>
+                Her interest in the humanities grew through learning experiences beyond the classroom. She chose Arts and went on to study journalism and social communications media. Practical, real-world work helped her connect what she was learning to the world around her. Her experience suggests that education can be most meaningful when students are encouraged to explore their interests and apply their learning.
+            </p>
+        </div>
+
+        <div class="qa">
+            <strong>Did your family support your choices?</strong>
+            <p>
+                Her family supported her decision to pursue journalism, although there were understandable concerns about safety and travelling late for work. She was the first person in her family to enter journalism. This adds another layer to her experience: encouragement matters, but young women can still have to navigate practical concerns when choosing a path that is unfamiliar to their families.
+            </p>
+        </div>
+
+        <div class="qa">
+            <strong>What did studying at an all-girls college mean to you?</strong>
+            <p>
+                Her postgraduate experience at an all-girls college brought together students from different parts of India. She described an environment that encouraged students to question ideas and engage with a feminist perspective. It gave her a space to discuss issues and see experiences through different viewpoints.
+            </p>
+        </div>
+
+    </div>
+
+    <!-- RADHA GOENKA -->
+
+    <div class="interview-panel" id="radha">
+
+        <div class="interview-top">
+            <div>
+                <div class="interview-name">Radha Goenka</div>
+                <div class="interview-role">
+                    Founder · Pehlay Akshar<br>
+                    Education and teacher training
+                </div>
+            </div>
+
+            <p class="interview-context">
+                Radha spoke from her work with children and teachers in underserved communities. Her perspective focused on the gap between girls' early potential and their ability to continue studying as they grow older, as well as the social and practical barriers behind that gap.
+            </p>
+        </div>
+
+        <div class="qa">
+            <strong>What does Pehlay Akshar work towards?</strong>
+            <p>
+                Pehlay Akshar works to build functional English skills among children from underserved communities. It partners mainly with the Brihanmumbai Municipal Corporation (BMC), and also works in places such as Pune and Thane. The organisation also focuses on teacher training. Radha explained that English can act as a connector to the internet and future employment, while emphasising that children should first build literacy in their mother tongue.
+            </p>
+        </div>
+
+        <div class="qa">
+            <strong>At what stage do you notice girls' education changing?</strong>
+            <p>
+                In Mumbai, she often sees girls as bright, vocal and engaged in the earlier grades. However, as they approach Grades 8 and 9, she notices a drop in motivation and in the likelihood that they will continue towards higher studies. She suggested that the disparity may be even greater outside Mumbai. This shows that the challenge is not always visible at the point of enrolment. It can become more pronounced as girls get older and expectations around them change.
+            </p>
+        </div>
+
+        <div class="qa">
+            <strong>How do gender expectations affect girls?</strong>
+            <p>
+                Radha spoke about conditioning and social expectations that can narrow the futures girls imagine for themselves. Marriage expectations, traditional gender roles and a lack of role models can influence whether girls see higher education or particular careers as realistic options. She also described how women may have to work harder to be heard, while often carrying a second shift of household responsibilities alongside paid work.
+            </p>
+        </div>
+
+        <div class="qa">
+            <strong>What practical barriers make continuing education difficult?</strong>
+            <p>
+                She identified several connected barriers: families prioritising boys' education when money is limited, school fees becoming harder to manage after Grade 8, domestic chores, caring for siblings, safety concerns and the distance to school. Poor toilet infrastructure can also affect girls' comfort and ability to attend regularly. These are not isolated problems. They can build on one another and make continuing education increasingly difficult.
+            </p>
+        </div>
+
+        <div class="qa">
+            <strong>What changes could make a difference?</strong>
+            <p>
+                Radha pointed to scholarships and free or subsidised higher education for girls, alongside safer school infrastructure and clean, usable bathrooms. Financial support matters, but it needs to be accompanied by an environment where girls can attend school safely and comfortably. Her answers made clear that improving access requires attention to both economic barriers and everyday conditions.
+            </p>
+        </div>
+
+        <div class="qa">
+            <strong>What can individuals and communities do?</strong>
+            <p>
+                She encouraged people to begin by asking questions and having conversations within their own homes and communities. Instead of assuming what girls or families need, she suggested listening to them directly. This approach places the experiences of the people affected at the centre of any solution, rather than treating them as passive recipients of help.
+            </p>
+        </div>
+
+    </div>
+
+</div>
+</section>
+
+<!-- GALLERY -->
+
+<section class="gallery" id="gallery">
+<div class="wrap">
+
+    <div class="section-head">
+        <div>
+            <div class="eyebrow">05 / Images</div>
+            <h2>Our favourite memories from the project</h2>
+            <p style="color:#c88e94;"><i>behind the scenes...</i></p>
+        </div>
+        
+    </div>
+
+    <div class="gallery-grid">
+
+        <div class="photo-slot">
+            
+            <img src="pic no 2.JPG" alt="Project photograph" onerror="this.style.display='none'">
+        </div>
+
+        <div class="photo-slot">
+            <div class="hint">The notebook drive</div>
+            <img src="NEW PIC 3.jpeg" alt="Notebook drive" onerror="this.style.display='none'">
+        </div>
+
+        <div class="photo-slot">
+            <div class="hint">Our notebook covers</div>
+            <img src="picture no1.JPG" alt="Designed notebook covers" onerror="this.style.display='none'">
+        </div>
+
+        <div class="photo-slot">
+            <div class="hint">Behind the scenes</div>
+            <img src="boys side.JPG" alt="Behind the scenes" onerror="this.style.display='none'">
+        </div>
+
+        <div class="photo-slot">
+            <div class="hint">The finished notebooks</div>
+            <img src="interviews.JPG" alt="Finished notebooks" onerror="this.style.display='none'">
+        </div>
+        <! row one of pics>
+
+
+    </div>
+    <br>
+<!-- SECOND ROW OF PICTURES -->
+<div class="gallery-grid gallery-grid-reverse">
+
+    <div class="photo-slot">
+
+        <img src="NEW PIC 1.JPG" alt="Project photograph" onerror="this.style.display='none'">
+    </div>
+
+    <div class="photo-slot">
+        <div class="hint">Working together</div>
+        <img src="NEW PIC 2.jpeg" alt="Project photograph" onerror="this.style.display='none'">
+    </div>
+
+    <div class="photo-slot">
+        <div class="hint">Behind the scenes</div>
+        <img src="circle pic.JPG" alt="Project photograph" onerror="this.style.display='none'">
+    </div>
+
+    <div class="photo-slot">
+        <div class="hint">Little details</div>
+        <img src="NEW PIC 4.jpeg" alt="Project photograph" onerror="this.style.display='none'">
+    </div>
+
+    <div class="photo-slot">
+        <div class="hint">More from the project</div>
+        <img src="NEW PIC 5.png" alt="Project photograph" onerror="this.style.display='none'">
+    </div>
+
+</div>
+
+</div>
+</section>
+
+ <div style="text-align:center; margin-top:22px;">
+        <a href="https://canva.link/4h28hwt7hqehyta" target="_blank" style="
+            display:inline-block;
+            padding:13px 30px;
+            background:#754b55;
+            color:#fff8f5;
+            border:1px solid #754b55;
+            border-radius:30px;
+            font-family:'DM Sans',sans-serif;
+            font-size:11px;
+            letter-spacing:1.5px;
+            text-transform:uppercase;
+            text-decoration:none;
+        ">
+            View poems →
+        </a>
+        <br> <br> 
+                <a href="https://canva.link/93knuu9hwfmd1qv" target="_blank" style="
+            display:inline-block;
+            padding:13px 30px;
+            background:#754b55;
+            color:#fff8f5;
+            border:1px solid #754b55;
+            border-radius:30px;
+            font-family:'DM Sans',sans-serif;
+            font-size:11px;
+            letter-spacing:1.5px;
+            text-transform:uppercase;
+            text-decoration:none;
+        ">
+            View Notebook covers →
+        </a>
+    </div>
+
+    <br><br>
+
+
+<!-- CLOSING -->
+
+<section class="closing">
+    <div class="eyebrow">The thought we leave you with</div>
+    <h2>Her future should be shaped by her dreams, not by the limits placed around them.</h2>
+    <p>Let her learn. Let her question. Let her choose what comes next.</p>
+</section>
+
+</main>
+
+<footer>
+    <div class="footer-inner">
+        <span>LET HER LEARN · GLOBAL PERSPECTIVES</span>
+        <span>Every girl deserves the chance to learn.</span>
+    </div>
+</footer>
+
+<script>
+function showInterview(id,button) {
+    document.querySelectorAll('.interview-panel').forEach(panel => {
+        panel.classList.remove('active');
+    });
+
+    document.querySelectorAll('.tab').forEach(tab => {
+        tab.classList.remove('active');
+    });
+
+    document.getElementById(id).classList.add('active');
+    button.classList.add('active');
+}
+
+document.querySelectorAll('.nav-links a').forEach(link => {
+    link.addEventListener('click', () => {
+        document.querySelector('.nav-links').classList.remove('open');
+    });
+});
+</script>
+
+</body>
+</html>
